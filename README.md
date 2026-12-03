@@ -1,5 +1,7 @@
 # PowerShell analysis playground
 
+[Open the playground](https://asklar.github.io/powershell-sandbox-playground/).
+
 Browser-only static PowerShell analysis using the Airbus parser and shared Rust
 analyzer. Inspect calls and resource requirements, generate MXC configurations,
 and download capability plans describing requirements that MXC cannot encode.

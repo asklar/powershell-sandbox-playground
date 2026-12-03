@@ -1,0 +1,107 @@
+{
+  "build": {
+    "id": "af286fc7e3df3ca0ef1e1e16f176b6cdd8737e022616df6e8ad95052ca2b9dda",
+    "schemaFingerprints": {
+      "lowering-result": "653a8423b69146df2bdb9d60a1422bf2533f4d7c09c3c30cb26c6afe379f692d",
+      "mxc": "207254fa94966a800fa70f01a2da73ae813d27fe8847200c92f4dd0e219649c2",
+      "request": "c1d2df2c80fb38c24e3b539772d363b49ce6444dd275a0b80c06975ba4b21493",
+      "result": "6044abd20719079886823f7ab7588985e686a4dec8502f8c89f86c3745e2887c",
+      "semantic-ir": "89662307de1e25fc88a49997ba854742bcd8048e437ebc6e415d8829a41c0603"
+    },
+    "sourceFingerprint": "a4128191ad73a2b51a1a50fa92a1dbec34dc43c14ddd1448e6b3e760c5569910"
+  },
+  "files": {
+    "assets/analysis.worker-SQA9CQez.js": {
+      "bytes": 14293,
+      "sha256": "4a2050ddf9e255e475fae2085f30474816a0f5711002ae2fab48b6de43624023"
+    },
+    "assets/analysis_wasm_bg-BkQT2TGm.wasm": {
+      "bytes": 17455928,
+      "sha256": "45820049462392423c3af7fca503842e1e9398b9819a24dc7a9ba5e4fe823a88"
+    },
+    "assets/index-D70l9GZw.js": {
+      "bytes": 355039,
+      "sha256": "c100ca1ee69c1a7a8a93266274b67e4bd80b401c0a72855d0ec5d04f9aa39fed"
+    },
+    "assets/index-ZvK3E953.css": {
+      "bytes": 12154,
+      "sha256": "fdb806b67976e3188b54f03fda4d7521b5ff90575c5773356687b34f892775a6"
+    },
+    "index.html": {
+      "bytes": 3729,
+      "sha256": "4d3ab0af57f71d00f097354d5ae0791854658caa4ec9717c6c4969920ff47efe"
+    },
+    "licenses/third-party.txt": {
+      "bytes": 2187728,
+      "sha256": "7fcee011be76a83ed42b1b20146a7246f03e5d630b41bb5d5a8f86e336593f00"
+    }
+  },
+  "runtimeMetadata": {
+    "inputHashVersion": "browser-input-v1",
+    "limits": {
+      "rawInputBytes": 16777216,
+      "requestBytes": 8388608,
+      "responseBytes": 67108864,
+      "sourceBytes": 1048576
+    },
+    "paths": [
+      "airbus"
+    ],
+    "runtime": {
+      "analysisLimits": {
+        "maxAlternatives": 32,
+        "maxFunctionDepth": 32,
+        "maxNodes": 100000,
+        "maxSourceBytes": 1048576,
+        "maxSteps": 100000
+      },
+      "browserApiVersion": 1,
+      "budgetAccounting": "target-sized-retained-state-v1",
+      "buildId": "af286fc7e3df3ca0ef1e1e16f176b6cdd8737e022616df6e8ad95052ca2b9dda",
+      "cFlagsFingerprint": "8db2a158151e58551646f940a0a3374c1d2042e373cade8b65f63dfc290bd148",
+      "canonicalIRVersion": "browser-ir-v1",
+      "compiler": {
+        "c": "clang version 23.1.0-rc3 (https://github.com/llvm/llvm-project 895aa2c896ada719451be2e3673c83da8ddf1141)",
+        "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
+      },
+      "contractVersion": 1,
+      "coreIdentity": "sha256:a4128191ad73a2b51a1a50fa92a1dbec34dc43c14ddd1448e6b3e760c5569910",
+      "flagsFingerprint": "9c1f98610d983c3b614819ec07ae29c5851d4ea98705939da91698a4e2f9de8c",
+      "limitations": [
+        "BudgetExceeded partial observations, including calls, effects, diagnostics and provenance, can differ between 32-bit and 64-bit targets. Partial analysis never authorizes a full policy.",
+        "IR inspection is bounded by the JSON nesting limit and can be unavailable even when source analysis returns a result.",
+        "Only the Airbus frontend runs in the browser. Independent fixture-oracle checks are unavailable."
+      ],
+      "parserPatch": "browser-build.2",
+      "parserVersion": "tree-sitter-powershell@0.26.6+browser-build.2/tree-sitter@0.27.0",
+      "rawResultBytes": 8388608,
+      "resources": {
+        "memoryMaximumBytes": 536870912,
+        "stackBytes": 33554432
+      },
+      "scannerWhitespace": "windows-crt-wint16-v1",
+      "schemaFingerprints": {
+        "lowering-result": "653a8423b69146df2bdb9d60a1422bf2533f4d7c09c3c30cb26c6afe379f692d",
+        "mxc": "207254fa94966a800fa70f01a2da73ae813d27fe8847200c92f4dd0e219649c2",
+        "request": "c1d2df2c80fb38c24e3b539772d363b49ce6444dd275a0b80c06975ba4b21493",
+        "result": "6044abd20719079886823f7ab7588985e686a4dec8502f8c89f86c3745e2887c",
+        "semantic-ir": "89662307de1e25fc88a49997ba854742bcd8048e437ebc6e415d8829a41c0603"
+      },
+      "sourceDirty": false,
+      "sourceFingerprint": "a4128191ad73a2b51a1a50fa92a1dbec34dc43c14ddd1448e6b3e760c5569910",
+      "sourceRevision": "93572d5714f298e85090e10925dfb27e838869c6",
+      "sourceWorkspace": "work-in-progress/member-continuations/tree",
+      "supportedOperations": [
+        "analyze",
+        "lower",
+        "format",
+        "import",
+        "export"
+      ],
+      "target": "wasm32-unknown-unknown",
+      "wasmBindgenVersion": "0.2.105"
+    },
+    "version": 1
+  },
+  "version": 1
+}
