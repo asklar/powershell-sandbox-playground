@@ -1,27 +1,27 @@
 {
   "build": {
-    "id": "bc4049ea76610fdaed2fd98fc4c616e2303c18697a3e50c3e707d791ddc8b6cf",
+    "id": "e9b69bd8b7ba4fc6c58b300fac851f39eaf48340c00be1017000ecb54815473f",
     "schemaFingerprints": {
       "lowering-result": "653a8423b69146df2bdb9d60a1422bf2533f4d7c09c3c30cb26c6afe379f692d",
       "mxc": "207254fa94966a800fa70f01a2da73ae813d27fe8847200c92f4dd0e219649c2",
-      "request": "1f47140297b894c3b97c7b24bff5a17c1c73e78108ac87d8f4d2db2673e9532c",
-      "result": "2691fc87d72d11554b1757e2c9bf14a29381699c2f76fa1a8e929e095cafb886",
+      "request": "dbd114fc2ec2eba5c5070802af78d7c0de112d40bc966256c5067efab3403b3e",
+      "result": "e8bc7cadc18a53d05f5cb4f66993e8cf42d0d1215801a14377a92afdb5e35313",
       "semantic-ir": "89662307de1e25fc88a49997ba854742bcd8048e437ebc6e415d8829a41c0603"
     },
-    "sourceFingerprint": "8161b660ac52fb2c9a8d9cff1741882a64da4b0c02896536595c4695843e1f61"
+    "sourceFingerprint": "57cb50b36b2efbc05bf096572b6c39c59b40eaea45fed060bb6ab0a900acac13"
   },
   "files": {
-    "assets/analysis.worker-BBFRo5gn.js": {
+    "assets/analysis.worker-BNvEybT0.js": {
       "bytes": 14293,
-      "sha256": "99a192d780797d669fe4de7db7793bf030274e0f427c985e7a52e86c63f6bac9"
+      "sha256": "9c4bcb899ed963583796128cbe26318570c68e8e146e3bb2ff8732447877ad3f"
     },
-    "assets/analysis_wasm_bg-DsJSrNKQ.wasm": {
-      "bytes": 17699716,
-      "sha256": "acd4eccac6833260bb4f2c0ff738a8d8f01167a0d35405f672a72a79b91a5a03"
+    "assets/analysis_wasm_bg-2UKayMYU.wasm": {
+      "bytes": 17719902,
+      "sha256": "a3d22a80804b2bbfd1c08945ce4fd917bb7e317829eb0bfb2ca10af2a471a074"
     },
-    "assets/index-Iey8JI-C.js": {
-      "bytes": 378886,
-      "sha256": "9c965fefe8dd65e95eb331cc2f51ed2a3d8c30dd3217491f469978186668c59e"
+    "assets/index-XbOHzmtG.js": {
+      "bytes": 380144,
+      "sha256": "95d7c496bc1c4ea64c8d8af996b52b154c961e2f48ba75a7476c31c17e4df00b"
     },
     "assets/index-ZvK3E953.css": {
       "bytes": 12154,
@@ -29,7 +29,7 @@
     },
     "index.html": {
       "bytes": 3729,
-      "sha256": "d608916a01770d6074cab680ce361d3745bb02e5f077f863911f361bf8b81cf7"
+      "sha256": "c44c6a58947c17036744bf3551b06b95fc91a005487833d1d5828e9594ff1487"
     },
     "licenses/third-party.txt": {
       "bytes": 2187728,
@@ -57,7 +57,7 @@
       },
       "browserApiVersion": 1,
       "budgetAccounting": "target-sized-retained-state-v1",
-      "buildId": "bc4049ea76610fdaed2fd98fc4c616e2303c18697a3e50c3e707d791ddc8b6cf",
+      "buildId": "e9b69bd8b7ba4fc6c58b300fac851f39eaf48340c00be1017000ecb54815473f",
       "cFlagsFingerprint": "8db2a158151e58551646f940a0a3374c1d2042e373cade8b65f63dfc290bd148",
       "canonicalIRVersion": "browser-ir-v1",
       "compiler": {
@@ -65,7 +65,7 @@
         "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
       },
       "contractVersion": 1,
-      "coreIdentity": "sha256:8161b660ac52fb2c9a8d9cff1741882a64da4b0c02896536595c4695843e1f61",
+      "coreIdentity": "sha256:57cb50b36b2efbc05bf096572b6c39c59b40eaea45fed060bb6ab0a900acac13",
       "flagsFingerprint": "9c1f98610d983c3b614819ec07ae29c5851d4ea98705939da91698a4e2f9de8c",
       "limitations": [
         "BudgetExceeded partial observations, including calls, effects, diagnostics and provenance, can differ between 32-bit and 64-bit targets. Partial analysis never authorizes a full policy.",
@@ -83,13 +83,13 @@
       "schemaFingerprints": {
         "lowering-result": "653a8423b69146df2bdb9d60a1422bf2533f4d7c09c3c30cb26c6afe379f692d",
         "mxc": "207254fa94966a800fa70f01a2da73ae813d27fe8847200c92f4dd0e219649c2",
-        "request": "1f47140297b894c3b97c7b24bff5a17c1c73e78108ac87d8f4d2db2673e9532c",
-        "result": "2691fc87d72d11554b1757e2c9bf14a29381699c2f76fa1a8e929e095cafb886",
+        "request": "dbd114fc2ec2eba5c5070802af78d7c0de112d40bc966256c5067efab3403b3e",
+        "result": "e8bc7cadc18a53d05f5cb4f66993e8cf42d0d1215801a14377a92afdb5e35313",
         "semantic-ir": "89662307de1e25fc88a49997ba854742bcd8048e437ebc6e415d8829a41c0603"
       },
       "sourceDirty": false,
-      "sourceFingerprint": "8161b660ac52fb2c9a8d9cff1741882a64da4b0c02896536595c4695843e1f61",
-      "sourceRevision": "f0d71d7d399ae4b516564b219091d2e6ce7e7bae",
+      "sourceFingerprint": "57cb50b36b2efbc05bf096572b6c39c59b40eaea45fed060bb6ab0a900acac13",
+      "sourceRevision": "46b16688e81a58114e5bebca68ba54f6fcf7ef5d",
       "sourceWorkspace": "work-in-progress/member-continuations/tree",
       "supportedOperations": [
         "analyze",
