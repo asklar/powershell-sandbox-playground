@@ -1,27 +1,27 @@
 {
   "build": {
-    "id": "bc601a050fc7c83f3ae10f495bb40bd0ca324c4f55adab43252ffadbc0d9c9e6",
+    "id": "769c8af397ca7791850ddfa4dccfd697ed47b8a0ceb27626898bec69e9f65e8d",
     "schemaFingerprints": {
-      "lowering-result": "653a8423b69146df2bdb9d60a1422bf2533f4d7c09c3c30cb26c6afe379f692d",
+      "lowering-result": "824697c6b7fe8a42524e2d15dc2c2b90872ea58ec3656ccdcc83d4f346f591fa",
       "mxc": "207254fa94966a800fa70f01a2da73ae813d27fe8847200c92f4dd0e219649c2",
-      "request": "dbd114fc2ec2eba5c5070802af78d7c0de112d40bc966256c5067efab3403b3e",
-      "result": "19bdf35c941eb55f2ecb2ecccc7c01fec2d435f391c3387d1c76a00cd54592b5",
-      "semantic-ir": "89662307de1e25fc88a49997ba854742bcd8048e437ebc6e415d8829a41c0603"
+      "request": "f8060c80be03cf51bc6005d36e462965707ae56c76a3f159dfd27ad437f57639",
+      "result": "773274ffaee28bef535d10fdc547cf8fa14e810e375da007d99a3db580e877f4",
+      "semantic-ir": "5dd20a246b8513847ad4a91666fbf2ebd958c3e45d07ab83125b01d021368623"
     },
-    "sourceFingerprint": "804bb3ca8bcd90e5df4ae3a98c50f7232937e40f3bc1a416e07eb2257c708f13"
+    "sourceFingerprint": "3208f805a2710816b6b8e77291ccee8f833789d7eaa89a63fa0be1fc2688eca7"
   },
   "files": {
-    "assets/analysis.worker-Xsq8qpWM.js": {
+    "assets/analysis.worker-CurOUTga.js": {
       "bytes": 14293,
-      "sha256": "a1372e22e5b14b885a7690ddd9530cd2877f142e81b6a3c505445ada9bd0c061"
+      "sha256": "3c9d1dc1e62d81c9b330bec324d36c90a28510ace983a6267c2277705bae9e0c"
     },
-    "assets/analysis_wasm_bg-Cas42ts7.wasm": {
-      "bytes": 17725262,
-      "sha256": "ddf56d77e3dc6a6100c29bf177c3590c1a575826a4d1d5f34bb7dd53f376bfa6"
+    "assets/analysis_wasm_bg-CqwpVj_h.wasm": {
+      "bytes": 17837694,
+      "sha256": "44d401d0347234fc4dec3a2ead77bccc94c002ceb6bbff91d26a325aa71db052"
     },
-    "assets/index-8B_2Mh6c.js": {
-      "bytes": 383123,
-      "sha256": "00e51c2fce2a7e0b768df3091b57b8a02485bb45ef8b57e9b595655222c93a5d"
+    "assets/index-B3r-plF0.js": {
+      "bytes": 387466,
+      "sha256": "4d654d4cdc7f34be3503817fd4a26532695312d9654c6b53bb6534156fe77e59"
     },
     "assets/index-ZvK3E953.css": {
       "bytes": 12154,
@@ -29,7 +29,7 @@
     },
     "index.html": {
       "bytes": 3729,
-      "sha256": "fb615c5f3d7ab396cf5cc4067dfc4529b3ba8bc9aa84e713a5f0a3a2900ec3ee"
+      "sha256": "8090de6830a7c42201c3e7d8d937f2f9f0c745213494a887e88e011c5fc247d2"
     },
     "licenses/third-party.txt": {
       "bytes": 2187728,
@@ -56,8 +56,8 @@
         "maxSteps": 100000
       },
       "browserApiVersion": 1,
-      "budgetAccounting": "target-sized-retained-state-v1",
-      "buildId": "bc601a050fc7c83f3ae10f495bb40bd0ca324c4f55adab43252ffadbc0d9c9e6",
+      "budgetAccounting": "target-sized-retained-state-v2",
+      "buildId": "769c8af397ca7791850ddfa4dccfd697ed47b8a0ceb27626898bec69e9f65e8d",
       "cFlagsFingerprint": "8db2a158151e58551646f940a0a3374c1d2042e373cade8b65f63dfc290bd148",
       "canonicalIRVersion": "browser-ir-v1",
       "compiler": {
@@ -65,7 +65,7 @@
         "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
       },
       "contractVersion": 1,
-      "coreIdentity": "sha256:804bb3ca8bcd90e5df4ae3a98c50f7232937e40f3bc1a416e07eb2257c708f13",
+      "coreIdentity": "sha256:3208f805a2710816b6b8e77291ccee8f833789d7eaa89a63fa0be1fc2688eca7",
       "flagsFingerprint": "9c1f98610d983c3b614819ec07ae29c5851d4ea98705939da91698a4e2f9de8c",
       "limitations": [
         "BudgetExceeded partial observations, including calls, effects, diagnostics and provenance, can differ between 32-bit and 64-bit targets. Partial analysis never authorizes a full policy.",
@@ -81,15 +81,15 @@
       },
       "scannerWhitespace": "windows-crt-wint16-v1",
       "schemaFingerprints": {
-        "lowering-result": "653a8423b69146df2bdb9d60a1422bf2533f4d7c09c3c30cb26c6afe379f692d",
+        "lowering-result": "824697c6b7fe8a42524e2d15dc2c2b90872ea58ec3656ccdcc83d4f346f591fa",
         "mxc": "207254fa94966a800fa70f01a2da73ae813d27fe8847200c92f4dd0e219649c2",
-        "request": "dbd114fc2ec2eba5c5070802af78d7c0de112d40bc966256c5067efab3403b3e",
-        "result": "19bdf35c941eb55f2ecb2ecccc7c01fec2d435f391c3387d1c76a00cd54592b5",
-        "semantic-ir": "89662307de1e25fc88a49997ba854742bcd8048e437ebc6e415d8829a41c0603"
+        "request": "f8060c80be03cf51bc6005d36e462965707ae56c76a3f159dfd27ad437f57639",
+        "result": "773274ffaee28bef535d10fdc547cf8fa14e810e375da007d99a3db580e877f4",
+        "semantic-ir": "5dd20a246b8513847ad4a91666fbf2ebd958c3e45d07ab83125b01d021368623"
       },
       "sourceDirty": false,
-      "sourceFingerprint": "804bb3ca8bcd90e5df4ae3a98c50f7232937e40f3bc1a416e07eb2257c708f13",
-      "sourceRevision": "ea292e1ef894b6a50f483be5f6230490a1ffa941",
+      "sourceFingerprint": "3208f805a2710816b6b8e77291ccee8f833789d7eaa89a63fa0be1fc2688eca7",
+      "sourceRevision": "5e0b720587af08ee449a28d349a7be535e36e2f3",
       "sourceWorkspace": "work-in-progress/member-continuations/tree",
       "supportedOperations": [
         "analyze",
